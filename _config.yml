@@ -1,0 +1,18 @@
+title: SIGBIT 2023
+description: 2023 SIGBIT Workshop on Web3 Technologies and Ecosystems, December 9, 2023, Hyderabad, India (Online)
+baseurl: /sigbit-2023
+markdown: kramdown
+exclude:
+  - README.md
+
+menu:
+  - title: Home
+    url: /
+  - title: CFP
+    url: /cfp.html
+  - title: Committees
+    url: /committee.html
+  - title: Registration
+    url: /registration.html
+  - title: Program
+    url: /program.html
